@@ -1,1 +1,1 @@
-Sidebar
+Sidebar has info in here

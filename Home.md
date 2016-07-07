@@ -1,3 +1,3 @@
 Welcome to the Test wiki!
 
-Link to Page 1
+[Page 1](https://github.com/minidozer/Test/wiki/Page1)
